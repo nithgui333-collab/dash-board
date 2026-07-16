@@ -1,0 +1,79 @@
+body {
+  font-family: "Kantumruuy Pro", sans-serif;
+  background-color: #f4f6f9;
+  overflow-x: hidden;
+}
+
+.sidebar {
+  min-height: 100vh;
+  background-color: #0f2537;
+  color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 100;
+}
+.sidebar .nav-link {
+  color: #a1b0cb;
+  transition: all 0.3s;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  color: #fff;
+  background-color: #1e3d59;
+}
+/* បង្កើតគម្លាតសម្រាប់ Main Content កុំឱ្យបាំងនឹង Sidebar */
+.main-content {
+  margin-left: 16.666667%; /* ត្រូវគ្នានឹង col-md-2 */
+  min-height: 100vh;
+}
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    min-height: auto;
+  }
+  .main-content {
+    margin-left: 0;
+  }
+}
+/* Styling សម្រាប់ Quiz */
+.quiz-option {
+  cursor: pointer;
+  transition: 0.2s;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+}
+.quiz-option:hover {
+  background-color: #f8f9fa;
+  border-color: #6f42c1;
+}
+.correct {
+  background-color: #d1e7dd !important;
+  border-color: #a3cfbb !important;
+  color: #0f5132;
+}
+.incorrect {
+  background-color: #f8d7da !important;
+  border-color: #f5c2c7 !important;
+  color: #842029;
+}
+/* Styling សម្រាប់ To-Do */
+.todo-item {
+  cursor: pointer;
+  transition: 0.2s;
+  border-radius: 8px !important;
+}
+.todo-item.completed {
+  background-color: #f8f9fa;
+  color: #adb5bd;
+  text-decoration: line-through;
+}
+.delete-btn {
+  display: none;
+}
+.todo-item:hover .delete-btn {
+  display: inline-block;
+}

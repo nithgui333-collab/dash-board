@@ -1,0 +1,115 @@
+body {
+  font-family: sans-serif;
+  background-color: #d8fff2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+  text-align: center;
+  font-size: 10px;
+}
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: #f0f0f0;
+  outline: none;
+}
+button#add-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  font-size: 20px;
+}
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.stat-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-box span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0d9424; 
+}
+
+.stat-box p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+.controller {
+  display: flex;
+  align-items: center;
+}
+#validate {
+  color: rgb(187, 9, 9);
+  font-size: 14px;
+  text-align: left;
+  padding-left: 10px;
+  height: 20px;
+  margin-bottom: 10px;
+}
+#message {
+  color: green;
+  font-size: 14px;
+  text-align: center;
+  padding-left: 30%;
+  height: 20px;
+  margin-bottom: 10px;
+}
+.todo-item {
+  background: #f0f0f0;
+  padding: 12px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+.check-action{
+  display:flex; 
+  align-items:center; 
+  gap:10px;
+}
+.actions {
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+}
+#empty-msg {
+    padding: 20px;
+    font-size: 14px;
+    font-style: italic;
+}
+

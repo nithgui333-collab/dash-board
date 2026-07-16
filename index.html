@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Assignments Dashboard</title>
+    
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="../Dashboard/css/style.css" />
+    <link rel="stylesheet" href="../Dashboard/css/todolist.css" />
+    <link rel="stylesheet" href="../Dashboard/css/quiz.css" />
+    <link rel="stylesheet" href="../Dashboard/css/profile.css">
+    <link rel="stylesheet" href="../Dashboard/css/khmer-shop.css" />
+    <link class="styles" rel="stylesheet" href="../Dashboard/css/student-managerment.css">
+    
+    <!-- Vendor CSS Frameworks -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruuy+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    
+    <div class="container-fluid p-0">
+      <div class="d-flex flex-column flex-md-row">
+        
+        <!-- Left Sidebar Navigation -->
+        <nav class="col-12 col-md-3 col-lg-2 sidebar p-3 d-flex flex-column justify-content-between">
+          <div>
+            <div class="py-3 mb-3 border-bottom border-secondary text-center">
+              <h4 class="fw-bold m-0 text-warning">JS Assignments</h4>
+              <small class="text-muted text-xs">Web Design II</small>
+            </div>
+            <ul class="nav flex-column">
+              <li class="nav-item">
+                <a class="nav-link active" id="nav-home" href="#" onclick="switchTab('home')">
+                  <i class="bi bi-house-door me-2"></i> ទំព័រដើម
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="nav-todo" href="#" onclick="switchTab('todo')">
+                  <i class="bi bi-list-check me-2"></i> បញ្ជីកិច្ចការ
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="nav-quiz" href="#" onclick="switchTab('quiz')">
+                  <i class="bi bi-patch-question me-2"></i> ល្បែងកម្រងសំណួរ
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="nav-profile" href="#" onclick="switchTab('profile')">
+                  <i class="bi bi-person me-2"></i> ប្រវត្តិរូបសិស្ស
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="nav-coffee" href="#" onclick="switchTab('coffee')">
+                  <i class="bi bi-cup-hot me-2"></i> ហាងកាហ្វេខ្មែរ
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" id="nav-crud" href="#" onclick="switchTab('crud')">
+                  <i class="bi bi-database me-2"></i> គ្រប់គ្រងសិស្ស
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="text-center text-muted small pt-3 border-top border-secondary">
+            © 2026 Web Design II
+          </div>
+        </nav>
+
+        <!-- Main Content Components Panel -->
+        <main class="col-12 col-md-9 col-lg-10 main-content px-md-5 py-4">
+          
+          <!-- ================= Home Center Application ================= -->
+          <div id="home-app">
+            <div class="mb-4">
+              <h2 class="fw-bold" style="color: #0f2537">មជ្ឈមណ្ឌល Assignment JavaScript</h2>
+              <p class="text-muted" style="text-align: center;">ជ្រើសរើសកិច្ចការណាមួយពី Left Menu ឬចុចលើកាតខាងក្រោម ដើម្បីមើលគំរូនីមួយៗ</p>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 p-3" style="cursor: pointer" onclick="switchTab('todo')">
+                  <div class="card-body">
+                    <div class="fs-1 mb-2">📋</div>
+                    <h5 class="fw-bold card-title">បញ្ជីកិច្ចការ (To-Do-List)</h5>
+                    <p class="card-text text-muted small">Click Event, createElement, រាប់ស្ថិតិ</p>
+                    <span class="badge bg-success-subtle text-success">ងាយស្រួលបំផុត</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 p-3" style="cursor: pointer" onclick="switchTab('quiz')">
+                  <div class="card-body">
+                    <div class="fs-1 mb-2">🎯</div>
+                    <h5 class="fw-bold card-title">ល្បែងកម្រងសំណួរ (Quiz)</h5>
+                    <p class="card-text text-muted small">Array of Objects, if/else, ពិន្ទុ + លទ្ធផល</p>
+                    <span class="badge bg-info-subtle text-info">ងាយ</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 p-3" style="cursor: pointer" onclick="switchTab('profile')">
+                  <div class="card-body">
+                    <div class="fs-1 mb-2"><i class="fa-solid fa-user-graduate" style="color: rgb(83, 83, 83);"></i></div>
+                    <h5 class="fw-bold card-title">ប្រវត្តិរូបសិស្ស</h5>
+                    <p class="card-text text-muted small">Tabs, Like, Skills bar, Guestbook, នាឡិកា</p>
+                    <span class="badge bg-info-subtle text-info">ងាយ</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 p-3" style="cursor: pointer" onclick="switchTab('coffee')">
+                  <div class="card-body">
+                    <div class="fs-1 mb-2">☕</div>
+                    <h5 class="fw-bold card-title">ហាងកាហ្វេខ្មែរ</h5>
+                    <p class="card-text text-muted small">Search, Filter, Cart (reduce), Add to cart</p>
+                    <span class="badge bg-warning-subtle text-warning">មធ្យម</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 p-3" style="cursor: pointer" onclick="switchTab('crud')">
+                  <div class="card-body">
+                    <div class="fs-1 mb-2">🎓</div>
+                    <h5 class="fw-bold card-title">គ្រប់គ្រងសិស្ស (CRUD)</h5>
+                    <p class="card-text text-muted small">Create, Update, Delete, Sort, Dashboard</p>
+                    <span class="badge bg-danger-subtle text-danger">Big Project</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= ១. បញ្ជីកិច្ចការ (To-Do App) ================= -->
+          <div id="todo-app" style="display: none; max-width: 500px" class="mx-auto">
+            <div class="container">
+              <h2 style="font-size: 20px">បញ្ជីកិច្ចការ (To-Do-List) <i class="bi bi-calendar2-check"></i></h2>
+              <div class="input-group">
+                <input type="text" id="todo-input" placeholder="សរសេរការងារថ្មី..." />
+                <button id="add-btn">+</button>
+              </div>
+
+              <div class="controller">
+                <div id="validate"></div>
+                <div id="message"></div>
+              </div>
+
+              <div class="stats-container">
+                <div class="stat-box">
+                  <span style="color: rgb(230, 21, 21)" id="total-count">0</span>
+                  <p style="color: rgb(230, 21, 21)">សរុប</p>
+                </div>
+                <div class="stat-box">
+                  <span style="color: rgb(8, 184, 8)" id="done-count">0</span>
+                  <p style="color: rgb(8, 184, 8)">រួចរាល់</p>
+                </div>
+                <div class="stat-box">
+                  <span style="color: rgb(231, 173, 13)" id="pending-count">0</span>
+                  <p style="color: rgb(231, 173, 13)">នៅសល់</p>
+                </div>
+              </div>
+              <div id="todo-list"></div>
+              <div id="empty-msg" style="text-align: center; color: #8b4513; margin-top: 15px">មិនទាន់មានកិច្ចការទេ!</div>
+            </div>
+          </div>
+
+          <!-- ================= ២. ល្បែងកម្រងសំណួរ (Quiz App) ================= -->
+          <div id="quiz-app" style="display: none; max-width: 800px" class="mx-auto">
+            
+
+            <div class="quiz-container" id="quiz-card">
+              <div class="header-container">
+              <h1><i class="fa-solid fa-trophy" style="color: rgb(83, 83, 83);"></i> ល្បែងសំណួរ (Quiz Game)</h1>
+            </div>
+              <div id="quiz-screen">
+                <div class="quiz-meta">
+                  <span class="progress-text" id="progress-text">សំណួរ 1 / 5</span>
+                  <span class="score-badge" id="score-badge">ពិន្ទុ 0</span>
+                </div>
+
+                <h2 class="question-text" id="question-text">1. HTML តំណាងឱ្យអ្វី?</h2>
+                <div class="options-container" id="options-container"></div>
+                <div id="feedback-message" class="feedback-msg"></div>
+
+                <button class="next-btn" id="next-btn" disabled>
+                  <span>សំណួរបន្ទាប់</span>
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+              </div>
+
+              <div id="result-screen" class="hidden">
+                <div class="result-content">
+                  <div class="final-trophy">🏆</div>
+                  <h2 id="final-score">5 / 5</h2>
+                  <p>សូមអបអរសាទរ! ធ្វើបានល្អណាស់!</p>
+                  <button class="restart-btn" id="restart-btn">
+                    <i class="bi bi-arrow-repeat"></i> លេងម្តងទៀត
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= ៣. ប្រវិត្តរូប (Profile App) ================= -->
+          <div id="profile-app" style="display: none; max-width: 800px" class="mx-auto">
+            <div class="container-1">
+              <div class="main-title-block">
+                <i class="fa-solid fa-address-card"></i>
+                <h1>ប្រវត្តិរូបសង្ខេប (Profile)</h1>
+              </div>
+
+              <div class="profile-card">
+                <div class="avatar-container">
+                  <i class="fa-solid fa-user-astronaut"></i>
+                </div>
+                <h2>សាប និត្យ</h2>
+                <p>សិស្សជំនាញទី២ • ជំនាញរចនាគេហទំព័រ</p>
+              </div>
+
+              <div class="tab-navigation">
+                <button class="tab-btn active" onclick="switchTabs('about')">អំពីខ្ញុំ</button>
+                <button class="tab-btn" onclick="switchTabs('skills')">ជំនាញ</button>
+                <button class="tab-btn" onclick="switchTabs('guestbook')">មតិយោបល់</button>
+              </div>
+
+              <div id="panel-about" class="tab-content active">
+                <div class="info-widget-card">
+                  <div class="widget-title"><i class="fa-solid fa-bullhorn"></i> សេចក្តីផ្តើម</div>
+                  <p class="about-text">
+                    សួស្តី! <b>សាប និត្យ</b> គឺជានិស្សិតរៀនផ្នែក Web Design។ អត្ថបទនេះបង្កើតឡើងដើម្បីបង្ហាញពីការប្រើប្រាស់ HTML, CSS និង JavaScript ។
+                  </p>
+                </div>
+
+                <div class="info-widget-card">
+                  <div class="widget-title"><i class="fa-regular fa-clock"></i> ម៉ោងបច្ចុប្បន្ន</div>
+                  <div id="live-clock" class="clock-display">00:00:00</div>
+                </div>
+
+                <div class="info-widget-card">
+                  <div class="widget-title"><i class="fa-regular fa-heart"></i> การពេញចិត្ត</div>
+                  <div class="like-container">
+                    <div class="like-counter-text">ចំនួនអ្នកចូលចិត្ត: <span id="like-count-value">0</span></div>
+                    <button class="btn-like" onclick="incrementLikes()">
+                      <i class="fa-solid fa-heart"></i> ចូលចិត្ត
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div id="panel-skills" class="tab-content">
+                <div class="info-widget-card">
+                  <div class="widget-title"><i class="fa-solid fa-chart-line"></i> ជំនាញបច្ចេកទេសរបស់ខ្ញុំ</div>
+                  <div class="skills-list">
+                    <div class="skill-item">
+                      <div class="skill-info"><span>HTML</span><span>90%</span></div>
+                      <div class="progress-bar-bg"><div class="progress-bar-fill" data-target="90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                      <div class="skill-info"><span>CSS</span><span>75%</span></div>
+                      <div class="progress-bar-bg"><div class="progress-bar-fill" data-target="75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                      <div class="skill-info"><span>JavaScript</span><span>60%</span></div>
+                      <div class="progress-bar-bg"><div class="progress-bar-fill" data-target="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                      <div class="skill-info"><span>Photoshop</span><span>50%</span></div>
+                      <div class="progress-bar-bg"><div class="progress-bar-fill" data-target="50%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div id="panel-guestbook" class="tab-content">
+                <div class="info-widget-card">
+                  <div class="widget-title"><i class="fa-regular fa-comment-dots"></i> សរសេរមតិយោបល់</div>
+                  <form id="guestbook-form" onsubmit="handleFormSubmission(event)">
+                    <div class="form-group">
+                      <label for="input-username">ឈ្មោះរបស់អ្នក</label>
+                      <input type="text" id="input-username" class="form-control" placeholder="បញ្ចូលឈ្មោះ..." required />
+                    </div>
+                    <div class="form-group">
+                      <label for="input-message">មតិយោបល់</label>
+                      <textarea id="input-message" class="form-control" placeholder="សរសេរអ្វីមួយនៅទីនេះ..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fa-solid fa-plus"></i> បញ្ជូនមតិ</button>
+                  </form>
+
+                  <div class="guestbook-log-panel">
+                    <div class="log-header">
+                      <i class="fa-solid fa-list-ul"></i> មតិយោបល់ដែលទទួលបាន (<span id="total-comments">0</span>)
+                    </div>
+                    <div id="entries-wrapper" class="entries-container">
+                      <div id="fallback-message" class="empty-log-msg">មិនទាន់មានមតិយោបល់នៅឡើយទេ...</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div> 
+          </div>
+
+          <!-- ================= ៤. ហាងកាហ្វេ (Coffee Shop App) ================= -->
+          <div id="coffee-app" style="display: none; max-width: 1280px;" class="mx-auto">
+            <div class="container">
+              <div class="header">
+                <h1><i class="fa-solid fa-mug-hot" style="color: rgb(116, 15, 15)"></i> ហាងកាហ្វេខ្មែរ (Coffee Shop)</h1>
+              </div>
+
+              <div class="controls-row">
+                <div class="search-wrapper">
+                  <input type="text" id="searchBox" placeholder="ស្វែងរកភេសជ្ជៈ..." />
+                </div>
+                <div class="filter-group" id="filterContainer">
+                  <button class="filter-btn active" data-cat="all">ទាំងអស់</button>
+                  <button class="filter-btn" data-cat="កាហ្វេ">កាហ្វេ</button>
+                  <button class="filter-btn" data-cat="តែ">តែ</button>
+                  <button class="filter-btn" data-cat="ទឹកក្រឡុក">ទឹកក្រឡុក</button>
+                </div>
+              </div>
+
+              <div class="menu-grid" id="menuGridContainer"></div>
+
+              <div class="cart-section">
+                <div class="cart-header">
+                  <i class="fa-solid fa-cart-arrow-down fa-float" style="color: rgb(22, 182, 133)"></i> កន្ត្រកទំនិញ (<span id="cartCountBadge">0</span>)
+                </div>
+                <ul class="cart-list" id="cartListContainer"></ul>
+                <div class="cart-totals">
+                  <span>សរុប៖</span>
+                  <span id="grandTotalOutput">$0.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= ៥. គ្រប់គ្រងសិស្ស (Student CRUD App) ================= -->
+          <div id="crud-app" style="display: none; max-width: 1280px;" class="mx-auto">
+            <div class="container">
+              <header>
+                <h1><i class="fa-solid fa-graduation-cap"></i> ប្រព័ន្ធគ្រប់គ្រងសិស្ស (CRUD)</h1>
+              </header>
+
+              <div class="dashboard">
+                <div class="card c-students">
+                  <h3 id="dash-total">0</h3>
+                  <p><i class="fa-solid fa-users"></i> សិស្សសរុប</p>
+                </div>
+                <div class="card c-avg">
+                  <h3 id="dash-avg">0.0</h3>
+                  <p><i class="fa-solid fa-chart-simple"></i> ពិន្ទុមធ្យម</p>
+                </div>
+                <div class="card c-max">
+                  <h3 id="dash-max">0</h3>
+                  <p><i class="fa-solid fa-award"></i> ពិន្ទុខ្ពស់បំផុត</p>
+                </div>
+                <div class="card c-failed">
+                  <h3 id="dash-failed">0</h3>
+                  <p><i class="fa-solid fa-triangle-exclamation"></i> ធ្លាក់ (F)</p>
+                </div>
+              </div>
+
+              <div class="section-panel">
+                <div class="panel-title"><i class="fa-solid fa-user-pen"></i> បញ្ចូលព័ត៌មានសិស្ស</div>
+                <form id="student-form">
+                  <input type="hidden" id="student-id" />
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label>ឈ្មោះសិស្ស</label>
+                      <input type="text" id="name" class="form-control" placeholder="ឧ. ចាន់ សុភា" required />
+                    </div>
+                    <div class="form-group">
+                      <label>ភេទ</label>
+                      <select id="gender" class="form-control" required>
+                        <option value="">-- ជ្រើសរើស --</option>
+                        <option value="ប្រុស">ប្រុស</option>
+                        <option value="ស្រី">ស្រី</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label>ថ្នាក់</label>
+                      <select id="class" class="form-control" required>
+                        <option value="">-- ជ្រើសរើស --</option>
+                        <option value="WD-A">WD-A</option>
+                        <option value="WD-B">WD-B</option>
+                        <option value="WD-C">WD-C</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label>ពិន្ទុ (0-100)</label>
+                      <input type="number" id="score" class="form-control" placeholder="ឧ. 85" min="0" max="100" required />
+                    </div>
+                  </div>
+                  <div class="btn-group">
+                    <button type="submit" class="btn btn-primary btn-submit" id="btn-save">
+                      <i class="fa-solid fa-folder-plus"></i> រក្សាទុក
+                    </button>
+                    <button type="button" class="btn btn-danger btn-clear" id="btn-clear">
+                      <i class="fa-solid fa-xmark" style="color: rgb(255, 255, 255);"></i> សម្អាត
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <div class="section-panel">
+                <div class="panel-title"><i class="fa-solid fa-box-archive"></i> បញ្ជីសិស្ស</div>
+
+                <div class="toolbar">
+                  <div class="search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search" class="form-control search-control" placeholder="ស្វែងរកតាមឈ្មោះ..." />
+                  </div>
+                  <select id="filter-class" class="form-control select-filter">
+                    <option value="">គ្រប់ថ្នាក់</option>
+                    <option value="WD-A">WD-A</option>
+                    <option value="WD-B">WD-B</option>
+                    <option value="WD-C">WD-C</option>
+                  </select>
+                  <select id="sort-score" class="form-control select-filter">
+                    <option value="">មិនតម្រៀប</option>
+                    <option value="desc">ពិន្ទុខ្ពស់មកទាប</option>
+                    <option value="asc">ពិន្ទុទាបមកខ្ពស់</option>
+                  </select>
+                </div>
+
+                <div class="table-responsive">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>ល.រ</th>
+                        <th>ឈ្មោះ</th>
+                        <th>ភេទ</th>
+                        <th>ថ្នាក់</th>
+                        <th>ពិន្ទុ</th>
+                        <th>និទ្ទេស</th>
+                        <th>សកម្មភាព</th>
+                      </tr>
+                    </thead>
+                    <tbody id="student-table-body">
+                      <!-- Dynamic Rows Insertion via JavaScript -->
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </main>
+      </div>
+    </div>
+
+    <!-- Scripts Loader -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle .min.js"></script>
+    <script src="../Dashboard/js/main.js"></script>
+    <script src="../Dashboard/js/todolist.js"></script>
+    <script src="../Dashboard/js/quizs.js"></script>
+    <script src="../Dashboard/js/profiles.js"></script>
+    <script src="../Dashboard/js/khmer-shop.js"></script>
+    <script src="../Dashboard/js/student-managerment.js"></script>
+   
+  </body>
+</html>

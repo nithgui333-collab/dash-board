@@ -1,0 +1,375 @@
+:root {
+  --primary-blue: #1e4d8c;
+  --secondary-blue: #153a6c;
+  --accent-orange: #f5a623;
+  --accent-hover: #e0961b;
+  --bg-light: #f4f7f6;
+  --text-dark: #333333;
+  --text-muted: #777777;
+  --border-color: #e1e8ed;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Kantumruy Pro", "Poppins", sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container-1 {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  padding-bottom: 25px;
+}
+
+
+/* Top Heading Block */
+.main-title-block {
+  padding: 20px 20px 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.main-title-block i {
+  font-size: 1.8rem;
+  color: var(--primary-blue);
+}
+.main-title-block h1 {
+  font-size: 1.5rem;
+  color: var(--primary-blue);
+  font-weight: 700;
+}
+
+/* Profile Banner Card */
+.profile-card {
+  background-color: var(--primary-blue);
+  margin: 0 20px 20px 20px;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.avatar-container {
+  width: 90px;
+  height: 90px;
+  background: #ffffff;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.avatar-container i {
+  font-size: 3rem;
+  color: var(--primary-blue);
+}
+
+.profile-card h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.profile-card p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+/* Tab Navigation Button Row */
+.tab-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 20px 25px 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+}
+
+.tab-btn {
+  background: #f0f2f5;
+  border: none;
+  padding: 10px 24px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #555;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  background: #e4e6e9;
+}
+
+.tab-btn.active {
+  background: var(--accent-orange);
+  color: white;
+}
+
+/* Content Panels Base States */
+.tab-content {
+  display: none;
+  padding: 0 25px;
+  animation: fadeIn 0.35s ease;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= TAB 1: ABOUT & WIDGETS ================= */
+.info-widget-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.widget-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about-text {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+.clock-display {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #222;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 5px 0;
+}
+
+.like-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+}
+
+.like-counter-text {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.like-counter-text span {
+  font-weight: 600;
+  color: #e0245e;
+}
+
+.btn-like {
+  background-color: #e0245e;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s;
+}
+
+.btn-like:hover {
+  background-color: #ca1f52;
+}
+
+/* ================= TAB 2: SKILLS PANEL ================= */
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 10px 5px;
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.progress-bar-bg {
+  background-color: #e9ecef;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  background-color: var(--primary-blue);
+  height: 100%;
+  border-radius: 6px;
+  width: 0%; /* Populated dynamically via JS transitions */
+  transition: width 1s cubic-bezier(0.1, 0.8, 0.3, 1);
+}
+
+/* ================= TAB 3: GUESTBOOK FORM & ENTRIES ================= */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd0d4;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background-color: #fafafa;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  background-color: #ffffff;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.btn-submit {
+  background-color: var(--accent-orange);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: var(--accent-hover);
+}
+
+.guestbook-log-panel {
+  margin-top: 25px;
+}
+
+.log-header {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.entries-container {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: #fafafa;
+  padding: 15px;
+  min-height: 60px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.empty-log-msg {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 10px 0;
+}
+
+.guestbook-entry {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.guestbook-entry:last-child {
+  margin-bottom: 0;
+}
+
+.entry-author {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  margin-bottom: 3px;
+}
+
+.entry-body {
+  font-size: 0.9rem;
+  color: #333;
+  word-break: break-word;
+}
